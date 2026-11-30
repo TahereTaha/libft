@@ -6,7 +6,7 @@
 /*   By: tatahere <tatahere@student.42barcelon      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/07/22 15:13:40 by tatahere          #+#    #+#             */
-/*   Updated: 2026/11/19 20:37:14 by tatahere         ###   ########.fr       */
+/*   Updated: 2026/11/30 17:09:03 by tatahere         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,7 +22,7 @@ char	*prnt_make_pading(char c, int size)
 
 	if (size < 0)
 		size = 0;
-	str = calloc(sizeof(char), size + 1);
+	str = ft_calloc(sizeof(char), size + 1);
 	if (!str)
 		return (NULL);
 	ft_memset(str, c, size);
